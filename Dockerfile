@@ -1,6 +1,6 @@
 # ╔══════════════════════════════════════╗
 # ║   🔥 JAYDEN XMD MINI — Dockerfile   ║
-# ║   Owner: Abby kiddy       ║
+# ║   Owner: JAYDEN XMD       ║
 # ╚══════════════════════════════════════╝
 
 FROM node:20-slim

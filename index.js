@@ -1,4 +1,4 @@
-'use strict';
+﻿'use strict';
 /**
  * 🔥 JAYDEN XMD — ANTI-BAN EDITION v9.0
  * ✅ Fixed: forwardingScore spam, browser fingerprint, presence abuse,

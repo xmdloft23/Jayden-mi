@@ -15,9 +15,9 @@ services:
       - key: BOT_NAME
         value: "🔥 JAYDEN XMD 🔥"
       - key: OWNER_NUMBER
-        value: "255619159794"
+        value: "255619150794"
       - key: OWNER_NAME
-        value: "JAYDEN XMD"
+        value: "Abby kiddy"
       - key: PREFIX
         value: "."
       - key: BOT_MODE
